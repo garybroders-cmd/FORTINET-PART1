@@ -1,6 +1,7 @@
-| Command | Purpose |
-|---------------------------------------------------------|----------------------------------------------------|
-| `get system interface physical '| Confirm real port names, IPs and link state 
+
+get system interface physical !!! Confirm real port names, IPs and link state 
+
+>>> Output
 
 FortiGate #  get system interface physical
 == [onboard]
@@ -30,7 +31,25 @@ FortiGate #  get system interface physical
         FEC_cap: none
 
 
-| `show system interface port2` '| Review LAN interface settings |
+show system interface port2` !!! Review LAN interface settings 
+
+>>> Output
+
+FortiGate # show system interface port2
+config system interface
+    edit "port2"
+        set vdom "root"
+        set ip 192.168.100.1 255.255.255.0
+        set allowaccess ping https ssh
+        set type physical
+        set alias "LAN"
+        set device-identification enable
+        set lldp-transmission enable
+        set role lan
+        set snmp-index 2
+        set ip-managed-by-fortiipam disable
+    next
+end
 | `show system dhcp server` | Review DHCP scope and vci-match |
 | `execute dhcp lease-list port2` | List issued DHCP leases |
 | `execute dhcp lease-clear all` | Clear stale leases |
