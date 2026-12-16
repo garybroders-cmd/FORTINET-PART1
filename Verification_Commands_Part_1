@@ -1,7 +1,7 @@
 | Command | Purpose |
 |---------------------------------------------------------|----------------------------------------------------|
-| `get system interface physical` | Confirm real port names, IPs and link state |
-| `show system interface port2` | Review LAN interface settings |
+| `get system interface physical '| Confirm real port names, IPs and link state |
+| `show system interface port2` '| Review LAN interface settings |
 | `show system dhcp server` | Review DHCP scope and vci-match |
 | `execute dhcp lease-list port2` | List issued DHCP leases |
 | `execute dhcp lease-clear all` | Clear stale leases |
