@@ -1,6 +1,35 @@
 | Command | Purpose |
 |---------------------------------------------------------|----------------------------------------------------|
-| `get system interface physical '| Confirm real port names, IPs and link state |
+| `get system interface physical '| Confirm real port names, IPs and link state 
+
+FortiGate #  get system interface physical
+== [onboard]
+	==[port1]
+		mode: static
+		ip: 192.168.53.50 255.255.255.0
+		ipv6: ::/0
+		status: up
+		speed: 10000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port2]
+		mode: static
+		ip: 192.168.100.1 255.255.255.0
+		ipv6: ::/0
+		status: up
+		speed: 10000Mbps (Duplex: full)
+		FEC: none
+		FEC_cap: none
+	==[port3]
+		mode: static
+		ip: 0.0.0.0 0.0.0.0
+		ipv6: ::/0
+		status: down
+		speed: n/a
+		FEC: none
+        FEC_cap: none
+
+
 | `show system interface port2` '| Review LAN interface settings |
 | `show system dhcp server` | Review DHCP scope and vci-match |
 | `execute dhcp lease-list port2` | List issued DHCP leases |
